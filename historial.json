@@ -326,5 +326,13 @@
     "orvananos": 0,
     "marca": 25,
     "ciudad": 180
+  },
+  "2026-12-01": {
+    "rojo": 6,
+    "tabe": 10,
+    "taboada": 5,
+    "orvananos": 9,
+    "marca": 149,
+    "ciudad": 190
   }
 }
